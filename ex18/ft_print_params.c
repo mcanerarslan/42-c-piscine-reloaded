@@ -6,9 +6,11 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 15:24:31 by maarslan          #+#    #+#             */
-/*   Updated: 2026/11/28 15:52:56 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/11/29 11:18:42 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+void	ft_putchar(char c);
 
 int	main(int argc, char *argv[])
 {
