@@ -6,7 +6,7 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 15:24:31 by maarslan          #+#    #+#             */
-/*   Updated: 2026/11/29 11:18:42 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/11/29 11:29:04 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ int	main(int argc, char *argv[])
 	int	j;
 
 	i = 1;
-	(void)argc;
 	while ((i < argc) && argv[i])
 	{
 		j = 0;
@@ -27,7 +26,8 @@ int	main(int argc, char *argv[])
 			ft_putchar(argv[i][j]);
 			j++;
 		}
-		ft_putchar(32);
+		ft_putchar('\n');
 		i++;
 	}
+	return (0);
 }
